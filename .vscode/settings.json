@@ -1,0 +1,7 @@
+{
+    "python.analysis.extraPaths": [
+        "/Users/dev.badhani/.vscode/extensions/ms-security.ms-sentinel-0.1.0/python",
+        "/Users/dev.badhani/.vscode/extensions/ms-security.ms-sentinel-2.0.2/python",
+        "/Users/dev.badhani/.vscode/extensions/ms-security.ms-sentinel-2.1.0/python"
+    ]
+}
